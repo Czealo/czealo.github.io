@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "home": {
+      "title": "czealo.github.io",
+      "description": "Czealo 的主页"
+    },
+    "fufu": {
+      "title": "czealo.github.io - Czealo's fufu",
+      "description": "Czealo 的 fufu：一只 fufu 玩偶"
+    }
+  },
+  "common": {
+    "skip": "跳到主要内容",
+    "brandAria": "Czealo 主页",
+    "navAria": "主导航",
+    "languageAria": "语言",
+    "nav": {
+      "home": "首页",
+      "fufu": "我的 fufu",
+      "docs": "文档"
+    },
+    "theme": {
+      "toDark": "切换到夜间主题",
+      "toLight": "切换到白色主题"
+    },
+    "menu": {
+      "open": "打开菜单",
+      "close": "关闭菜单"
+    },
+    "footer": {
+      "docs": "文档",
+      "bilibili": "Bilibili",
+      "github": "GitHub",
+      "top": "回到顶部",
+      "motto": "Merry Christmas!!!"
+    },
+    "viewLarger": "看大图",
+    "closeImage": "关闭大图"
+  },
+  "home": {
+    "tagline": "欢迎随便看看。",
+    "lead": "我是 Czealo，这里是我和我的 fufu 的天地！",
+    "photoTag": "我的 fufu",
+    "stickers": {
+      "hello": "你好!",
+      "fufu": "fufu!"
+    },
+    "actions": {
+      "fufu": "fufu",
+      "docs": "文档"
+    },
+    "follow": {
+      "label": "关注",
+      "bilibili": "Bilibili",
+      "bilibiliAria": "在 Bilibili 关注 Czealo",
+      "github": "GitHub",
+      "githubAria": "在 GitHub 关注 Czealo"
+    },
+    "fufu": {
+      "label": "fufu",
+      "title": "我的 fufu",
+      "text": "一只 fufu 玩偶",
+      "link": "打开 fufu 页"
+    }
+  },
+  "fufu": {
+    "label": "fufu",
+    "title": "认识我的 fufu",
+    "lead": "一只 fufu 玩偶",
+    "mainCaption": "原图",
+    "closeupCaption": "裁剪版本",
+    "notesTitle": "亿些介绍",
+    "notes": {
+      "one": "看起来脑袋很大，身体很小，圆滚滚的，抱起来手感很不错",
+      "two": "光线偏暖，青绿色看着有点偏蓝，所以照片里的颜色和实物略有出入",
+      "three": "顺手买的，后来成为我最喜欢的玩偶，平时就放在床头",
+      "four": "双马尾的造型很可爱，头发和身体都是软乎乎的材质",
+      "five": "拍照的时候怎么摆都觉得憨憨的，越看越喜欢"
+    },
+    "back": "回到主页"
+  }
+}

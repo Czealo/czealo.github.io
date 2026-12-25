@@ -1,0 +1,4 @@
+include:
+  - _assets
+  - _src
+  - docs/_sidebar.md

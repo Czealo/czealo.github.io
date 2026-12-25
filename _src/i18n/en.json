@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "home": {
+      "title": "czealo.github.io",
+      "description": "Czealo's homepage"
+    },
+    "fufu": {
+      "title": "czealo.github.io - Czealo's fufu",
+      "description": "Czealo's fufu: a fufu plushie"
+    }
+  },
+  "common": {
+    "skip": "Skip to main content",
+    "brandAria": "Czealo homepage",
+    "navAria": "Main navigation",
+    "languageAria": "Language",
+    "nav": {
+      "home": "Home",
+      "fufu": "My fufu",
+      "docs": "Docs"
+    },
+    "theme": {
+      "toDark": "Switch to dark theme",
+      "toLight": "Switch to light theme"
+    },
+    "menu": {
+      "open": "Open menu",
+      "close": "Close menu"
+    },
+    "footer": {
+      "docs": "Docs",
+      "bilibili": "Bilibili",
+      "github": "GitHub",
+      "top": "Back to top",
+      "motto": "Merry Christmas!!!"
+    },
+    "viewLarger": "View larger image",
+    "closeImage": "Close larger image"
+  },
+  "home": {
+    "tagline": "Feel free to look around.",
+    "lead": "I'm Czealo, and this is the world of me and my fufu!",
+    "photoTag": "My fufu",
+    "stickers": {
+      "hello": "Hello!",
+      "fufu": "fufu!"
+    },
+    "actions": {
+      "fufu": "fufu",
+      "docs": "Docs"
+    },
+    "follow": {
+      "label": "Follow",
+      "bilibili": "Bilibili",
+      "bilibiliAria": "Follow Czealo on Bilibili",
+      "github": "GitHub",
+      "githubAria": "Follow Czealo on GitHub"
+    },
+    "fufu": {
+      "label": "fufu",
+      "title": "My fufu",
+      "text": "A fufu plushie",
+      "link": "Open the fufu page"
+    }
+  },
+  "fufu": {
+    "label": "fufu",
+    "title": "Meet my fufu",
+    "lead": "A fufu plushie",
+    "mainCaption": "Original photo",
+    "closeupCaption": "Cropped version",
+    "notesTitle": "A whole bunch of notes",
+    "notes": {
+      "one": "It looks like it has a big head and a small body, all round and chubby, and it feels great to hold",
+      "two": "The lighting is rather warm, and the teal looks a bit bluish, so the colors in the photo differ slightly from the real thing",
+      "three": "Bought it on a whim, and it later became my favorite plushie—it usually sits by my bed",
+      "four": "The twin-tail style is really cute, and both the hair and body are made of soft, squishy material",
+      "five": "No matter how I posed it for the photo, it always looked a bit goofy—and the more I look at it, the more I like it"
+    },
+    "back": "Back to home"
+  }
+}
