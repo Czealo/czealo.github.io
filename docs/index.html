@@ -419,16 +419,21 @@
   window.$docsify = {
     name: 'Czealo',
     repo: 'Czealo/czealo.github.io',
-    loadSidebar: true,
-    alias: {
-      '/.*/_sidebar.md': '/_sidebar.md',
-    },
+    loadSidebar: 'SIDEBAR.md',
     routerMode: 'hash',
     homepage: 'gs.md',
     search: {
       placeholder: '搜索文档...',
       noData: '未找到结果',
     },
+    plugins: [
+      function (hook) {
+        hook.doneEach(function () {
+          document.title = 'czealo.github.io - Docs';
+        });
+      },
+    ],
+  };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
 </body>
