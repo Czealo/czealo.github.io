@@ -1,4 +1,4 @@
-- [快速开始](gs.md 'Get started')
+- [快速开始](/ 'Get started')
 ---
 - [名字的由来](name.md)
 - [更新日志](changelog.md)
