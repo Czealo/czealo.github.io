@@ -415,23 +415,21 @@
   <noscript>
     <p>文档由 docsify 渲染，请启用 JavaScript 后访问</p>
   </noscript>
-  <script>
-    window.$docsify = {
-      name: 'Czealo',
-      nameLink: '/',
-      loadSidebar: true,
-      homepage: 'gs.md',
-      themeColor: '#0b8a75',
-      auto2top: true,
-      plugins: [
-        function (hook) {
-          hook.doneEach(function () {
-            document.title = 'czealo.github.io - Docs';
-          });
-        }
-      ]
-    };
-  </script>
-  <script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
+<script>
+  window.$docsify = {
+    name: 'Czealo',
+    repo: 'Czealo/czealo.github.io',
+    loadSidebar: true,
+    alias: {
+      '/.*/_sidebar.md': '/_sidebar.md',
+    },
+    routerMode: 'hash',
+    homepage: 'gs.md',
+    search: {
+      placeholder: '搜索文档...',
+      noData: '未找到结果',
+    },
+</script>
+<script src="https://cdn.jsdelivr.net/npm/docsify@4"></script>
 </body>
 </html>
