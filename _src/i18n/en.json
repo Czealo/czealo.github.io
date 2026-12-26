@@ -7,6 +7,10 @@
     "fufu": {
       "title": "czealo.github.io - Czealo's fufu",
       "description": "Czealo's fufu: a fufu plushie"
+    },
+    "mc": {
+      "title": "czealo.github.io - MC Saves",
+      "description": "Czealo's Minecraft note block music saves"
     }
   },
   "common": {
@@ -17,6 +21,7 @@
     "nav": {
       "home": "Home",
       "fufu": "My fufu",
+      "mc": "MC Saves",
       "docs": "Docs"
     },
     "theme": {
@@ -78,5 +83,23 @@
       "five": "No matter how I posed it for the photo, it always looked a bit goofy—and the more I look at it, the more I like it"
     },
     "back": "Back to home"
+  },
+  "mc": {
+    "label": "Minecraft",
+    "title": "MC saves",
+    "lead": "My Minecraft note block music saves.",
+    "collection": "Saved collection",
+    "allDownloads": "All downloads",
+    "download": "Download save",
+    "watch": "Watch video",
+    "back": "Back to home",
+    "items": {
+      "mcml": {
+        "title": "Merry Christmas, Mr. Lawrence"
+      },
+      "lum": {
+        "title": "Luminous Memory"
+      }
+    }
   }
 }

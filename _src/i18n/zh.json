@@ -7,6 +7,10 @@
     "fufu": {
       "title": "czealo.github.io - Czealo's fufu",
       "description": "Czealo 的 fufu：一只 fufu 玩偶"
+    },
+    "mc": {
+      "title": "czealo.github.io - MC Saves",
+      "description": "Czealo 的 Minecraft 音符盒音乐存档"
     }
   },
   "common": {
@@ -17,6 +21,7 @@
     "nav": {
       "home": "首页",
       "fufu": "我的 fufu",
+      "mc": "MC 存档",
       "docs": "文档"
     },
     "theme": {
@@ -78,5 +83,23 @@
       "five": "拍照的时候怎么摆都觉得憨憨的，越看越喜欢"
     },
     "back": "回到主页"
+  },
+  "mc": {
+    "label": "Minecraft",
+    "title": "MC 存档",
+    "lead": "我的 Minecraft 音符盒音乐存档。",
+    "collection": "收藏合集",
+    "allDownloads": "完整下载链接",
+    "download": "下载存档",
+    "watch": "观看视频",
+    "back": "回到主页",
+    "items": {
+      "mcml": {
+        "title": "Merry Christmas, Mr. Lawrence"
+      },
+      "lum": {
+        "title": "Luminous Memory"
+      }
+    }
   }
 }
